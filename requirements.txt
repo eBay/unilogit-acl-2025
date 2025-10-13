@@ -28,7 +28,7 @@ scipy
 seaborn
 setuptools==73.0.1
 sse_starlette==2.2.1
-torch==2.6.0
+torch==2.7.1+cu118
 torcheval==0.0.7
 tqdm==4.67.1
 transformers==4.53.0
